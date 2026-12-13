@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wheelhouse-matrix"
+version = "0.1.0"
+description = "Check pinned wheelhouse coverage against captured Python targets."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["packaging>=24.2,<27"]
+license = {file = "LICENSE"}
+
+[project.scripts]
+wheelhouse-matrix = "wheelhouse_matrix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
